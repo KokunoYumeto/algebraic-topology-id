@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l05-notice}
@@ -15,7 +15,7 @@ Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topo
 
 Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, serta pemindahan keterangan dari catatan pinggir ke badan teks. Beberapa koreksi dan klarifikasi matematis terbatas juga diterapkan: sampul pada bukti serat diganti dengan subdivisi interval yang tunduk pada sampul trivial; notasi ruang penutup bertitik diperbaiki; konvensi serat kosong dan ketergantungan identifikasi pada pilihan dijelaskan; morfisma kategori ruang penutup dinyatakan lengkap; contoh analisis kompleks dibatasi pada klaim monodromi yang memang didukung; argumen trivialisasi interval memakai rantai subinterval dan lema penempelan; trivialisasi dinormalisasi pada serat awal; kesalahan tipe pada fungsi transisi diperbaiki; serta notasi dan bukti keunikan pengangkatan diperjelas. Semua perubahan substantif tersebut merupakan bagian dari adaptasi, bukan kutipan dari sumber lain.
 
-Sumber tidak memuat lingkungan latihan dalam rentang ini. Karena itu, bagian pendamping penguasaan di akhir unit menambahkan empat pemeriksaan penguasaan beserta solusi lengkap, juga bukti bagi lema kekompakan dan proposisi tarik balik yang tidak dibuktikan dalam sumber. Seluruh materi baru itu tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Sumber tidak memuat lingkungan latihan dalam rentang ini. Karena itu, bagian pendamping penguasaan di akhir unit menambahkan empat pemeriksaan penguasaan beserta solusi lengkap, juga bukti bagi lema kekompakan dan proposisi tarik balik yang tidak dibuktikan dalam sumber. Seluruh materi baru itu tersedia di bawah CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 5 {#o012-rbt-l05}
 
@@ -469,7 +469,7 @@ $\widetilde{(\gamma\circ\psi)}_z$, dan kedua lintasan terangkat mempunyai titik 
 
 # Pendamping penguasaan: pemeriksaan dan solusi lengkap {.unnumbered #o012-rbt-l05-mastery}
 
-Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC BY 4.0. Tidak ada latihan eksplisit dalam rentang sumber Kuliah 5 ini. Empat pemeriksaan berikut menutup langkah-langkah pembuktian dan penerapan yang paling penting; semuanya langsung disertai solusi lengkap. Bukti Lema 5.1 yang tidak dituliskan dalam sumber juga diberikan.
+Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC0 1.0. Tidak ada latihan eksplisit dalam rentang sumber Kuliah 5 ini. Empat pemeriksaan berikut menutup langkah-langkah pembuktian dan penerapan yang paling penting; semuanya langsung disertai solusi lengkap. Bukti Lema 5.1 yang tidak dituliskan dalam sumber juga diberikan.
 
 ::: {.exercise #o012-rbt-l05-mcheck-001}
 **Pemeriksaan penguasaan 5.1 (serat tipikal dan transpor).** Jelaskan perbedaan logis antara pernyataan “semua serat di atas satu komponen lintasan mempunyai tipe isomorfisma yang sama” dan “suatu lintasan $\gamma$ menentukan transpor $\gamma_*$”. Mengapa Akibat 5.3 lebih kuat daripada bukti pertama Proposisi 4.3, tetapi belum memberikan identifikasi yang bebas dari pilihan lintasan?

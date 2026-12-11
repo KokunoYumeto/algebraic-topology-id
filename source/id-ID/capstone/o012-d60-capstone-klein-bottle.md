@@ -8,7 +8,7 @@ lang: id-ID
 course_id: D60
 edition_unit_id: O012-ORIG-CAPSTONE
 course_route_unit_id: D60-R14
-rights: "CC BY-SA 4.0; materi asli edisi ini"
+rights: "CC0 1.0; materi asli edisi ini"
 origin: "Lapisan sintesis asli; tidak disalin dari Roberts, Fomberg, atau bank soal Fomberg."
 provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kredit penulis dan lisensi komponen sumber tetap dipertahankan."
 status: "capstone rekonstruksi bukti, komputasi, dan batas inferensi"
@@ -26,7 +26,7 @@ yang **tidak** dapat disimpulkan dari hitungan terbatas.
 
 ::: {.note #o012-d60-capstone-status data-origin="edition-original"}
 **Status dan batas.** Semua soal, petunjuk, solusi, peta bukti, dan rubrik
-oral di sini merupakan materi asli berlisensi CC BY-SA 4.0. Capstone ini
+oral di sini merupakan materi asli di bawah dedikasi CC0 1.0. Capstone ini
 terpisah dari sensus 108 soal bersolusi; ia adalah satu asesmen penutup yang
 memakai keempat laboratorium dan seluruh rute sebagai prasyarat. Tidak ada
 pernyataan soal atau solusi dari bank masalah Fomberg yang dipakai.
@@ -410,13 +410,13 @@ informasi operasi kohomologi berada di luar daftar hingga ini.
 
 ## Hak, atribusi, dan provenans {#o012-d60-capstone-rights}
 
-::: {.rights data-origin="edition-original" data-license="CC-BY-SA-4.0"}
+::: {.rights data-origin="edition-original" data-license="CC0-1.0"}
 Capstone, termasuk kasus botol Klein, soal, petunjuk, solusi, tabel, rubrik,
-dan peta bukti, adalah materi asli edisi di bawah **CC BY-SA 4.0**. Ia
+dan peta bukti, adalah materi asli edisi di bawah dedikasi **CC0 1.0**. Ia
 bergantung secara konseptual pada hasil Roberts CC BY 4.0 dan Fomberg CC
 BY-SA 4.0 yang tetap diatribusikan pada komponen masing-masing; tidak ada
 teks sumber atau bank masalah yang disalin. Catatan perubahan dan
-pemberitahuan non-pengesahan komponen sumber tetap berlaku. Produksi dibantu oleh
+pemberitahuan non-pengesahan komponen sumber tetap berlaku. Produksi dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna. Edisi ini tidak
 menyiratkan dukungan, pengesahan, atau afiliasi penulis maupun institusi
 sumber.

@@ -6,14 +6,14 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "21 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l02-notice}
 
 Unit ini merupakan terjemahan dan adaptasi Bahasa Indonesia atas *Algebraic Topology* karya David Michael Roberts (2019), tepatnya `Notes.tex` baris 349–584 pada commit `b947ad2e9f9e301bfe24590a9db653bc54fa1a53`. Penanda `\lecturenum{3}` muncul di tengah baris 585, sesudah kata “This”; seluruh kalimat pada baris 585 dan seterusnya disisihkan untuk unit berikutnya agar batas kuliah tidak menghasilkan fragmen kalimat. Karya sumber tersedia di bawah [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
-Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan satu latihan dari catatan pinggir ke blok latihan, pelengkapan bukti yang hanya diisyaratkan oleh sumber, dan tujuh koreksi terbatas: tanda pembentuk himpunan pada definisi $D^n$, faktor koordinat dalam pemeriksaan kontinuitas kontraksi, argumen nilai antara untuk ruang diskret, peubah terikat yang hilang pada syarat surjektif bersama, kasus ruang kosong dalam definisi keterhubungan, serta dua syarat kontinuitas yang hilang pada klaim tentang lintasan dan pemetaan ke ruang diskret. Materi pendamping penguasaan setelah teks inti ditulis khusus untuk edisi ini dan juga tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan satu latihan dari catatan pinggir ke blok latihan, pelengkapan bukti yang hanya diisyaratkan oleh sumber, dan tujuh koreksi terbatas: tanda pembentuk himpunan pada definisi $D^n$, faktor koordinat dalam pemeriksaan kontinuitas kontraksi, argumen nilai antara untuk ruang diskret, peubah terikat yang hilang pada syarat surjektif bersama, kasus ruang kosong dalam definisi keterhubungan, serta dua syarat kontinuitas yang hilang pada klaim tentang lintasan dan pemetaan ke ruang diskret. Materi pendamping penguasaan setelah teks inti ditulis khusus untuk edisi ini dan tersedia di bawah dedikasi CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 2 {#o012-rbt-l02}
 

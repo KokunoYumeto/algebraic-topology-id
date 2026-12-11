@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "23 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l22-notice}
@@ -50,10 +50,10 @@ koefisien $\mathbb Z\to\mathbb R$ dibatasi pada himpunan-$\Delta$ berhingga.
 Bukti yang oleh sumber hanya disebut “latihan” diselesaikan secara lengkap.
 
 Enam pemeriksaan penguasaan, enam petunjuk, dan enam solusi lengkap merupakan
-materi asli edisi dan tersedia di bawah CC BY 4.0. Edisi ini bersifat
+materi asli edisi dan tersedia di bawah CC0 1.0. Edisi ini bersifat
 independen; edisi ini tidak disponsori, didukung, disahkan, ataupun diberi
 status resmi oleh David Michael Roberts atau institusinya. Produksi edisi ini
-dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra**. Pernyataan ini menambah
+dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra**. Pernyataan ini menambah
 transparansi proses dan tidak mengurangi kredit penulis sumber ataupun kredit
 kontributor manusia.
 

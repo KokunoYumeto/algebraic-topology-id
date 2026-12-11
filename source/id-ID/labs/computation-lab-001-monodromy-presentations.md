@@ -3,7 +3,7 @@ title: "Laboratorium Komputasi 1 — Monodromi Ruang Penutup dan Presentasi Grup
 lang: id-ID
 course_id: "D60"
 laboratory_id: "D60-LAB01"
-license: "CC BY-SA 4.0"
+license: "CC0 1.0"
 edition_unit_id: "O012-ORIG-LAB01"
 course_route_unit_ids: ["D60-R04", "D60-R05", "D60-R06"]
 origin: "Materi asli edisi; bukan bagian dari sumber Roberts atau Fomberg."
@@ -388,10 +388,10 @@ ia terikat pada kode yang sama dengan kode yang disajikan dalam pembaca.
 ## Hak, atribusi, dan provenans {#o012-d60-lab01-rights}
 
 Laboratorium, program, uji, keluaran acuan, interpretasi, dan solusi ini adalah
-materi asli edisi dan didistribusikan di bawah CC BY-SA 4.0. Materi ini
+materi asli edisi dan didistribusikan di bawah dedikasi CC0 1.0. Materi ini
 menggunakan hasil matematika yang sudah dikembangkan dalam edisi Roberts dan
 lapisan rute komposit, tetapi tidak menyalin ekspresi dari bank masalah yang
-dikecualikan. Produksi dilakukan dengan **OpenAI Codex gpt-5.6-sol, Ultra**
+dikecualikan. Produksi dilaksanakan oleh **OpenAI Codex gpt-5.6-sol, Ultra**
 atas arahan pengguna. Kredit, lisensi, dan hubungan sumber David Michael
 Roberts serta Yeheli Fomberg tetap dibedakan; laboratorium ini tidak menyiratkan
 dukungan atau pengesahan dari penulis sumber.

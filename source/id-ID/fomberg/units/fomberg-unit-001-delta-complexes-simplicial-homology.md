@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "24 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Sections 1.1-1.2"
 edition_unit_id: "O012-FOM-001"
 course_route_unit_id: "D60-R08"
@@ -24,8 +24,8 @@ Rentang yang diterjemahkan ialah baris 31–614, Bagian 1.1–1.2: 584 baris fis
 
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-Terjemahan, pemformatan semantik, koreksi terbatas, dan materi penguasaan asli
-di bawah ini diterbitkan dengan lisensi yang sama. Perubahan meliputi
+Terjemahan, pemformatan semantik, dan koreksi terbatas memakai lisensi yang sama; materi penguasaan asli
+di bawah ini: CC0 1.0. Perubahan meliputi
 penerjemahan, pemberian pengenal stabil, penggambaran ulang diagram secara
 reflow dan dapat diakses, serta pembetulan salah ketik yang dicatat satu per
 satu dalam audit. Blok yang seluruhnya dikomentari sebagai rencana “akan
@@ -33,7 +33,7 @@ ditambahkan” dalam TeX tidak diperlakukan sebagai isi pembaca.
 
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau afiliasi
 dengan Yeheli Fomberg, Nir Lazarovich, ataupun institusi mereka. Produksi
-terjemahan, struktur semantik, dan QA dibantu oleh
+terjemahan, struktur semantik, dan QA dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna. Tidak ada prosa dari
 bank soal Fomberg yang dikecualikan ataupun materi MIT yang disalin ke unit ini.
 

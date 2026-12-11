@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l10-notice}
@@ -61,8 +61,8 @@ lima pemeriksaan dengan solusi lengkap: aksi reguler dan kesetiaan; langkah
 yang menuntaskan perhitungan $\pi_1(S^1)$; sifat universal baji; pemeriksaan
 lokal dan monodromi penutup tiga lembaran; serta batas logis antara
 nonkomutativitas yang sudah dibuktikan dan struktur grup bebas yang baru akan
-dibuktikan. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC
-BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau
+dibuktikan. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC0
+1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau
 pengesahan dari penulis sumber.
 
 # Kuliah 10 {#o012-rbt-l10}

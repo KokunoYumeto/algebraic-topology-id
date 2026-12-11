@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l13-notice}
@@ -58,8 +58,8 @@ Sumber memuat dua latihan tanpa solusi. Pendamping penguasaan yang jelas
 ditandai sebagai materi asli edisi memberi solusi lengkap untuk keduanya dan
 untuk keterampilan yang belum diuji: presentasi amalgamasi, reduksi kata
 grupoid, sifat universal, perhitungan lingkaran, hipotesis baji, relasi yang
-dibunuh oleh sel-$2$, dan kata permukaan genus-$g$. Materi pendamping itu juga
-tersedia di bawah CC BY 4.0 dan tidak meminjam solusi eksternal. Edisi ini
+dibunuh oleh sel-$2$, dan kata permukaan genus-$g$. Materi pendamping tersebut
+tersedia di bawah CC0 1.0 dan tidak meminjam solusi eksternal. Edisi ini
 bersifat independen; edisi ini tidak disponsori, didukung, disahkan, ataupun
 diberi status resmi oleh David Michael Roberts, MIT, Haynes Miller, Sanath
 Devalapurkar, Yeheli Fomberg, Nir Lazarovich, atau institusi mereka.
@@ -974,7 +974,7 @@ Bagian ini merupakan materi asli edisi, bukan bagian dari Notes.tex. Enam
 pemeriksaan berikut dibatasi pada konsep dan data Unit 13. Pemeriksaan 13.2
 dan 13.3 menyelesaikan dua latihan sumber; pemeriksaan lain menutup langkah
 yang dipakai sumber tetapi belum dijadikan latihan. Seluruh solusi disusun
-mandiri dan tersedia di bawah CC BY 4.0.
+mandiri dan tersedia di bawah CC0 1.0.
 
 ::: {.exercise #o012-rbt-l13-mcheck-001 data-origin="edition-original"}
 **Pemeriksaan penguasaan 13.1 (presentasi amalgamasi).** Misalkan

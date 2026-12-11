@@ -40,7 +40,7 @@ NAV_FRAGMENT = b'''\n<!-- program-matematika-global-nav:start -->
 
 # Exact pre-navigation identities from the previously deployed Pages workflow.
 BASELINE = {
-    "index.html": (85580, "5cc4a29f2c29b274328b574d6698a51d75af0939f9959937db8d679c38ad51b8"),
+    "index.html": (85582, "423080b947285ae1ef46f618433ac6f5530e64fd8a8f6f0ff5edd0f2d592e07d"),
     "units-001-002/index.html": (220035, "d3b5cbfaa3511823821ecf9ba26a4eaec7c84d937417927d11bde3f66abc9f54"),
     "units-001-003/index.html": (359397, "33281cc46faa3d560c968b657526cd914786c991d1475b5563911a265bd316c1"),
     "units-001-004/index.html": (494732, "8c8f5e1ad8172a2d97e3931fc3b4f2a3aa7f9e8a709260a27103f7eca0f1357d"),
@@ -74,7 +74,7 @@ BASELINE = {
     "roberts-001-030-fomberg-001-007-ca01-hints-r01-r06-ca02-ca03-lab01-lab02/index.html": (15615104, "d0c6afddfa92759d475258bf08f20ea4019eccf72b7554128b2b938bd247b375"),
     "roberts-001-030-fomberg-001-007-ca01-hints-r01-r06-ca02-ca03-lab01-lab02-lab03/index.html": (15828588, "c221955503cec820c7581c740a038ac1774999ac6a6014f8d0783da2cd08bf0d"),
     "roberts-001-030-fomberg-001-007-ca01-hints-r01-r06-ca02-ca03-lab01-lab02-lab03-lab04/index.html": (15974648, "a76e31fc92e1554a6b14ffaccc1ad1001ee5c2838a3e36d1441b98519b39d4f8"),
-    "roberts-001-030-fomberg-001-007-ca01-hints-r01-r06-ca02-ca03-lab01-lab02-lab03-lab04-capstone/index.html": (16049720, "a17ce8e3e4d6b93de5e678ce38f3b7834c3b6a9ca1bff063fd3e879875e254a8"),
+    "roberts-001-030-fomberg-001-007-ca01-hints-r01-r06-ca02-ca03-lab01-lab02-lab03-lab04-capstone/index.html": (16049667, "92c05eb0966bd5d4fe5351b287f132050df3d82dec1072bd0fecc49598f02849"),
 }
 
 REQUIRED_URLS = (

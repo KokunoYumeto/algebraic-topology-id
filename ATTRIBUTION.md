@@ -25,14 +25,19 @@ Source: <https://git.sr.ht/~yp/math-notes/tree/563194fae879178b9a6871b249513bfc2
 
 The Fomberg source is available under the [Creative Commons
 Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
-The Fomberg adaptation and its separately identified mastery material are
-distributed under CC BY-SA 4.0. The previously released Roberts-only Indonesian
-translation and its Roberts-only unit companions remain CC BY 4.0. The
-integrated Roberts–Fomberg reader, its arrangement, and new cross-component
-material are distributed under CC BY-SA 4.0. The Roberts CC BY 4.0 and Fomberg
-CC BY-SA 4.0 component identities, attribution, and change notices remain
-separately recoverable. The repository-wide scope matrix is in
-[`LICENSE.md`](LICENSE.md).
+The Fomberg adaptation, with the edition's corrections, proof repairs and
+redraws of Fomberg's text, is distributed under CC BY-SA 4.0. Its separately
+identified mastery material, which does not reproduce Fomberg's text or problem
+bank, is original edition material dedicated to the public domain under CC0 1.0.
+The Roberts-only Indonesian translation remains CC BY 4.0; its unit companions
+(mastery checks, hints, complete solutions, proof closures and audits) are
+original edition material under CC0 1.0. In the integrated Roberts–Fomberg
+reader each component keeps its own terms; the reader's arrangement, new
+cross-component material, the cumulative assessments D60-CA02 and D60-CA03, the
+computation laboratories 1–4 and the D60 capstone are original edition material
+under CC0 1.0. The Roberts CC BY 4.0 and Fomberg CC BY-SA 4.0 component
+identities, attribution, and change notices remain separately recoverable. The
+repository-wide scope matrix is in [`LICENSE.md`](LICENSE.md).
 
 Changes include translation into Bahasa Indonesia, semantic restructuring into
 stable reader units, accessibility-oriented reflow, independently documented
@@ -40,12 +45,12 @@ source corrections, semantic redraws/descriptions of diagrams, and separately
 identified worked mastery material with hints and complete solutions.
 
 The separately identified *Asesmen Kumulatif 1 — Topologi Dasar, Ruang
-Penutup, dan Homotopi* is original edition material under CC BY-SA 4.0. It is
+Penutup, dan Homotopi* is original edition material under CC0 1.0. It is
 not part of either Roberts's or Fomberg's source text and does not imply their
 authorship or endorsement.
 
 The separately identified *Petunjuk penguasaan untuk Rute 1–6* is also
-original edition material under CC BY-SA 4.0. Its 36 hints are an additive
+original edition material under CC0 1.0. Its 36 hints are an additive
 reader layer bound to existing exercises and complete solutions; they do not
 alter or claim authorship of those underlying prompts or solutions, are not
 part of either Roberts's or Fomberg's source text, and do not imply either
@@ -53,7 +58,7 @@ author's endorsement.
 
 ## Production provenance
 
-The Indonesian edition's translation, semantic restructuring, quality assurance, build engineering, and release preparation were carried out with **OpenAI Codex gpt-5.6-sol, Ultra**, acting at the user's direction. This process note does not replace or diminish the source author's credit, the human direction of the edition, or any component-specific attribution and license notice.
+The Indonesian edition's translation, semantic restructuring, quality assurance, build engineering, and release preparation were carried out by **OpenAI Codex gpt-5.6-sol, Ultra**, acting at the user's direction. This process note does not replace or diminish the source author's credit, the human direction of the edition, or any component-specific attribution and license notice.
 
 This is an independent edition. It is not sponsored, endorsed, or granted
 official status by David Michael Roberts, MIT, Haynes Miller, Sanath

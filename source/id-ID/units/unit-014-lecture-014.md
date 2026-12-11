@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l14-notice}
@@ -56,7 +56,7 @@ solusi lengkap: naturalitas monodromi; kedua latihan sumber; lema
 $\mathbf BG$; audit tipe pada contoh lingkaran; serta reduksi melalui komponen,
 orbit, dan hipotesis SLSC. Tidak satu pun solusi memakai konstruksi ruang
 penutup universal atau hasil klasifikasi dari kuliah sesudahnya. Seluruh materi
-pendamping tersedia di bawah CC BY 4.0 dan tidak meminjam solusi eksternal.
+pendamping tersedia di bawah CC0 1.0 dan tidak meminjam solusi eksternal.
 Edisi ini bersifat independen; edisi ini tidak disponsori, didukung, disahkan,
 ataupun diberi status resmi oleh David Michael Roberts, MIT, Haynes Miller,
 Sanath Devalapurkar, Yeheli Fomberg, Nir Lazarovich, atau institusi mereka.
@@ -649,7 +649,7 @@ Bagian ini merupakan materi asli edisi, bukan bagian dari Notes.tex. Enam
 pemeriksaan berikut hanya memakai hasil yang tersedia sampai akhir Unit 14.
 Pemeriksaan 14.2 dan 14.3 menyelesaikan dua latihan sumber; Pemeriksaan 14.4
 memberi bukti bagi lema yang tidak dibuktikan sumber. Seluruh solusi disusun
-mandiri dan tersedia di bawah CC BY 4.0.
+mandiri dan tersedia di bawah CC0 1.0.
 
 ::: {.exercise #o012-rbt-l14-mcheck-001 data-origin="edition-original"}
 **Pemeriksaan penguasaan 14.1 (naturalitas dan fungtorialitas).** Misalkan

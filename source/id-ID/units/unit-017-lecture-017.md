@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l17-notice}
@@ -63,7 +63,7 @@ diperoleh secara terpisah. Kesalahan cabang kedua operasi $\#_2$ juga
 diperbaiki dari $f_1$ menjadi $f_2$.
 
 Keenam pemeriksaan penguasaan beserta solusi lengkap merupakan materi asli
-edisi dan tersedia di bawah CC BY 4.0. Edisi ini bersifat independen; edisi
+edisi dan tersedia di bawah CC0 1.0. Edisi ini bersifat independen; edisi
 ini tidak disponsori, didukung, disahkan, ataupun diberi status resmi oleh
 David Michael Roberts, MIT, Haynes Miller, Sanath Devalapurkar, Yeheli
 Fomberg, Nir Lazarovich, atau institusi mereka.

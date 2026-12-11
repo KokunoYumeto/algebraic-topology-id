@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l11-notice}
@@ -53,7 +53,7 @@ bebas; verifikasi pushout topologis dan ruang vektor; serta kemandirian
 subdivisi bersama homotopi eksplisit antara dua lintasan batas persegi. Bagian
 terakhir juga mencatat dengan tepat langkah global mana yang belum tersedia
 sebelum Kuliah 12. Seluruh materi pendamping yang ditambahkan tersedia di
-bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan
+bawah CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan
 atau pengesahan dari penulis sumber.
 
 # Kuliah 11 {#o012-rbt-l11}

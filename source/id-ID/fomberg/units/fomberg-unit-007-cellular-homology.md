@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan koreksi sumber dan pendamping penguasaan"
 date: "26 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Section 1.13"
 source_lines: "3518-4185"
 edition_unit_id: "O012-FOM-007"
@@ -30,8 +30,8 @@ a22afacfdbecdfad48942421412c4cff1c0f317eb77f18253578125a5d0d7ce2.
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 Terjemahan, pemformatan semantik, koreksi terbatas, tiga gambar ulang
-aksesibel, tiga perbaikan bukti, serta materi penguasaan asli di bawah ini
-diterbitkan dengan lisensi yang sama. Pembaca memakai satu PNG untuk setiap
+aksesibel, dan tiga perbaikan bukti memakai lisensi yang sama; materi penguasaan asli di bawah ini:
+CC0 1.0. Pembaca memakai satu PNG untuk setiap
 gambar geometris; master SVG berpasangan dipertahankan di sampingnya untuk
 rekam asal-usul, aksesibilitas, dan penggunaan ulang tanpa rugi. Empat belas
 diagram aljabar lainnya dipertahankan sebagai matematika semantik yang dapat
@@ -48,7 +48,7 @@ maknanya tanpa bergantung pada warna atau tata letak.
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau
 afiliasi dengan Yeheli Fomberg, Nir Lazarovich, ataupun institusi mereka.
 Produksi terjemahan, struktur semantik, gambar ulang, materi asli, dan QA
-dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna.
+dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna.
 
 # Homologi Seluler {#o012-fom-u007 data-origin="source-derived" data-source-lines="3518-4185" data-course-route-unit-id="D60-R12"}
 

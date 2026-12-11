@@ -3,7 +3,7 @@ title: "Laboratorium Komputasi 2 — Matriks Batas dan Bentuk Normal Smith"
 lang: id-ID
 course_id: "D60"
 laboratory_id: "D60-LAB02"
-license: "CC BY-SA 4.0"
+license: "CC0 1.0"
 edition_unit_id: "O012-ORIG-LAB02"
 course_route_unit_ids: ["D60-R08"]
 origin: "Materi asli edisi; bukan bagian dari sumber Roberts atau Fomberg."
@@ -539,10 +539,10 @@ sama dengan data yang disajikan dalam pembaca.
 ## Hak, atribusi, dan provenans {#o012-d60-lab02-rights}
 
 Laboratorium, program, uji, keluaran acuan, interpretasi, dan solusi ini adalah
-materi asli edisi dan didistribusikan di bawah CC BY-SA 4.0. Materi ini memakai
+materi asli edisi dan didistribusikan di bawah dedikasi CC0 1.0. Materi ini memakai
 konsep matematika yang sudah dikembangkan dalam edisi Roberts–Fomberg, tetapi
-tidak menyalin ekspresi dari bank masalah yang dikecualikan. Produksi dilakukan
-dengan **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna. Kredit,
+tidak menyalin ekspresi dari bank masalah yang dikecualikan. Produksi dilaksanakan
+oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna. Kredit,
 lisensi, dan hubungan sumber David Michael Roberts serta Yeheli Fomberg tetap
 dibedakan; laboratorium ini tidak menyiratkan dukungan atau pengesahan dari
 penulis sumber.

@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l15-notice}
@@ -61,7 +61,7 @@ subgrup, dan kepenuhan-setiaan fungtor monodromi. Edisi ini mempertahankan
 batas logis itu. Tujuh pemeriksaan penguasaan asli edisi hanya menyelesaikan
 langkah yang sudah menjadi kewajiban Unit 15: pemisahan menurut komponen,
 aksi kanan, orbit, penstabil, contoh lingkaran, dan sifat torsor yang bersifat
-kondisional. Materi pendamping tersedia di bawah CC BY 4.0 dan tidak meminjam
+kondisional. Materi pendamping tersedia di bawah CC0 1.0 dan tidak meminjam
 solusi eksternal. Edisi ini bersifat independen; edisi ini tidak disponsori,
 didukung, disahkan, ataupun diberi status resmi oleh David Michael Roberts,
 MIT, Haynes Miller, Sanath Devalapurkar, Yeheli Fomberg, Nir Lazarovich, atau

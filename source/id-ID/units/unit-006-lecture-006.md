@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l06-notice}
@@ -15,7 +15,7 @@ Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topo
 
 Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, dan pemindahan semua keterangan pinggir ke urutan bacaan utama. Koreksi atau klarifikasi substantif yang diterapkan adalah sebagai berikut: contoh penutup eksponensial dibuat konsisten sebagai $p\colon\mathbb{R}\to S^1$, $p(t)=e^{it}$, sehingga serat dan titik akhir pengangkatan benar; hipotesis bagi pemilihan satu titik serat pada setiap komponen lintasan ruang atas dinyatakan; dua salah ketik pada pembahasan faktorisasi dan homotopi diperbaiki; bukti kekontinuan operator pengangkatan diperbaiki dengan kendali eksplisit pada irisan lembaran, menggantikan himpunan yang salah tipe, lingkungan yang tidak didefinisikan, dan klaim kesamaan yang tidak terbukti dalam sumber; contoh manifold memakai bola koordinat yang benar-benar konveks; serta indeks anting-anting Hawaii dibatasi pada $n\geq1$. Semua perbaikan merupakan bagian dari adaptasi independen ini, bukan salinan ungkapan dari sumber lain.
 
-Rentang sumber tidak memuat lingkungan latihan. Bagian pendamping penguasaan menambahkan empat pemeriksaan beserta solusi lengkap: aksi loop pada penutup lingkaran, basis topologi kompak-terbuka, kekontinuan dan kesurjektifan transpor, serta contoh-contoh SLSC. Bukti utama Wada--Roberts tidak diberikan dalam sumber, melainkan dirujuk ke *Handout 1*. Agar unit dapat dipelajari mandiri, pendamping menutup celah itu dengan pembuktian khusus kasus $n=1$ yang diturunkan langsung dari definisi SLSC dan diberi label tegas sebagai materi edisi, bukan sebagai teks Roberts atau reproduksi handout. Seluruh materi pendamping tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Rentang sumber tidak memuat lingkungan latihan. Bagian pendamping penguasaan menambahkan empat pemeriksaan beserta solusi lengkap: aksi loop pada penutup lingkaran, basis topologi kompak-terbuka, kekontinuan dan kesurjektifan transpor, serta contoh-contoh SLSC. Bukti utama Wada--Roberts tidak diberikan dalam sumber, melainkan dirujuk ke *Handout 1*. Agar unit dapat dipelajari mandiri, pendamping menutup celah itu dengan pembuktian khusus kasus $n=1$ yang diturunkan langsung dari definisi SLSC dan diberi label tegas sebagai materi edisi, bukan sebagai teks Roberts atau reproduksi handout. Seluruh materi pendamping tersedia di bawah CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 6 {#o012-rbt-l06}
 
@@ -594,7 +594,7 @@ Atribusi yang dicantumkan dalam sumber: H. Wada, “Local connectivity of mappin
 
 # Pendamping penguasaan: pemeriksaan dan solusi lengkap {.unnumbered #o012-rbt-l06-mastery}
 
-Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC BY 4.0. Keempat pemeriksaan berikut dapat dikerjakan tanpa sumber tambahan dan semuanya disertai solusi lengkap. Bagian terakhir memberikan bukti mandiri khusus kasus Teorema 6.2 yang digunakan dalam mata kuliah ini; bukti tersebut merupakan kontribusi edisi dan bukan reproduksi *Handout 1*.
+Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC0 1.0. Keempat pemeriksaan berikut dapat dikerjakan tanpa sumber tambahan dan semuanya disertai solusi lengkap. Bagian terakhir memberikan bukti mandiri khusus kasus Teorema 6.2 yang digunakan dalam mata kuliah ini; bukti tersebut merupakan kontribusi edisi dan bukan reproduksi *Handout 1*.
 
 ::: {.exercise #o012-rbt-l06-mcheck-001}
 **Pemeriksaan penguasaan 6.1 (aksi loop pada penutup lingkaran).** Untuk

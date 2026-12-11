@@ -3,7 +3,7 @@ title: "Laboratorium Komputasi 3 — Batas Seluler dan Derajat"
 lang: id-ID
 course_id: "D60"
 laboratory_id: "D60-LAB03"
-license: "CC BY-SA 4.0"
+license: "CC0 1.0"
 edition_unit_id: "O012-ORIG-LAB03"
 course_route_unit_ids: ["D60-R12", "D60-R14"]
 origin: "Materi asli edisi; bukan bagian dari sumber Roberts atau Fomberg."
@@ -514,7 +514,7 @@ $Ax-y$ dari data, bukan menerima daftar jawaban sebagai satu-satunya bukti.
 
 Laboratorium, program, uji, keluaran acuan, pembuktian perluasan derajat ke
 permukaan, interpretasi, dan solusi ini adalah materi asli edisi dan
-didistribusikan di bawah CC BY-SA 4.0. Jangkar konseptual yang dipertahankan
+didistribusikan di bawah CC0 1.0. Jangkar konseptual yang dipertahankan
 ialah Fomberg `algebraic_topology.tex:2849–2875` untuk definisi/sifat derajat,
 `:3037–3114` untuk derajat lokal dan contoh peta pangkat,
 `:3612–3664` untuk pemetaan batas seluler, dan `:3740–3845` untuk struktur CW
@@ -523,7 +523,7 @@ penghubung, bukti permukaan, data matriks, tugas, dan solusi di sini ditulis
 secara independen dan tidak menyalin ekspresi sumber atau bank masalah yang
 dikecualikan.
 
-Produksi dilakukan dengan **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan
+Produksi dilaksanakan oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan
 pengguna. Kredit, lisensi, dan hubungan sumber David Michael Roberts serta
 Yeheli Fomberg tetap dibedakan. Laboratorium ini tidak menyiratkan dukungan
 atau pengesahan dari penulis sumber maupun institusi mana pun.

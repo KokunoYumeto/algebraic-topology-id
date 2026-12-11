@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l07-notice}
@@ -15,7 +15,7 @@ Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topo
 
 Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, serta pemindahan tugas dan gambar dari catatan pinggir ke urutan bacaan utama. Sepuluh grafik TikZ pinggir diganti dengan rumus eksplisit bagi keenam pemetaan parameter $\phi,\psi,\alpha,\beta,\mu,\nu$; dengan demikian semua informasi matematisnya tetap tersedia dalam bentuk yang dapat dibaca perangkat bantu. Koreksi substantif yang diterapkan adalah: notasi serat $Z_{\gamma(0)}$ diperbaiki; label dua grafik asosiativitas diselaraskan dengan rumusnya; homotopi afin yang keliru karena mengulang $\phi$ diperbaiki agar benar-benar menginterpolasi $\phi$ dan $\psi$; kata “terhubung” pada contoh $S^2$ diperkuat menjadi “terhubung lintasan,” sesuai hipotesis yang dipakai; dan arah aksi transpor dijelaskan secara eksplisit sebagai aksi kanan—atau, setelah membalik loop, sebagai representasi kiri—agar urutan komposisi tidak tersamarkan.
 
-Rentang sumber tidak memberikan bukti bagi lema transpor-konkatenasi, proposisi fungtor ruang loop, atau akibat fungtorialitas $\pi_1$. Kekontinuan operasi konkatenasi diserahkan ke *Assignment 2*, dan identifikasi dengan kelas homotopi bertitik $S^1\to X$ diberikan sebagai latihan pinggir. Bagian pendamping penguasaan menutup semuanya dengan empat pemeriksaan beserta solusi lengkap dan mandiri. Seluruh materi pendamping tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Rentang sumber tidak memberikan bukti bagi lema transpor-konkatenasi, proposisi fungtor ruang loop, atau akibat fungtorialitas $\pi_1$. Kekontinuan operasi konkatenasi diserahkan ke *Assignment 2*, dan identifikasi dengan kelas homotopi bertitik $S^1\to X$ diberikan sebagai latihan pinggir. Bagian pendamping penguasaan menutup semuanya dengan empat pemeriksaan beserta solusi lengkap dan mandiri. Seluruh materi pendamping tersedia di bawah CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 7 {#o012-rbt-l07}
 
@@ -489,7 +489,7 @@ Bukti lengkap Proposisi 7.2 dan bagian fungtorial Akibat 7.1 juga diberikan dala
 
 # Pendamping penguasaan: pemeriksaan dan solusi lengkap {.unnumbered #o012-rbt-l07-mastery}
 
-Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC BY 4.0. Empat pemeriksaan berikut menutup semua bukti dan tugas yang ditinggalkan sumber pada rentang Kuliah 7.
+Bagian ini merupakan materi baru untuk edisi bahasa Indonesia dan tersedia di bawah CC0 1.0. Empat pemeriksaan berikut menutup semua bukti dan tugas yang ditinggalkan sumber pada rentang Kuliah 7.
 
 ::: {.exercise #o012-rbt-l07-mcheck-001}
 **Pemeriksaan penguasaan 7.1 (bukti Lema 7.1).** Buktikan bahwa transpor serat menghormati konkatenasi lintasan.

@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l09-notice}
@@ -51,8 +51,8 @@ setia dan penuh; invers eksplisit bagi trivialitas di atas $I\times X$;
 konstruksi pengangkatan homotopi dari sebuah penampang; serta identifikasi
 orbit--stabilisator dengan kedua konvensi koset. Solusi terakhir memberi bukti
 mandiri bagi teorema penutup tanpa menyalin ungkapan bukti pada kuliah
-berikutnya. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC BY
-4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau
+berikutnya. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC0
+1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau
 pengesahan dari penulis sumber.
 
 # Kuliah 9 {#o012-rbt-l09}

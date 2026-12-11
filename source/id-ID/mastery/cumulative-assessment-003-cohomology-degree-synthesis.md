@@ -7,7 +7,7 @@ edition_unit_id: O012-ORIG-CA03
 course_route_unit_ids:
   - D60-R13
   - D60-R14
-rights: "CC BY-SA 4.0"
+rights: "CC0 1.0"
 origin: "Materi edisi asli; bukan bagian dari sumber Roberts atau Fomberg."
 provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kredit dan hak komponen sumber tetap dipertahankan."
 ---
@@ -21,10 +21,10 @@ Kerjakan semua soal sebelum membuka petunjuk dan solusi jika berkas ini dipakai
 sebagai ujian.
 
 Seluruh soal, petunjuk, dan solusi di bawah merupakan materi edisi asli
-berlisensi CC BY-SA 4.0. Tidak ada soal dari bank masalah Fomberg yang disalin
+di bawah dedikasi CC0 1.0. Tidak ada soal dari bank masalah Fomberg yang disalin
 atau diadaptasi. Materi ini tidak mengubah urutan ataupun penomoran edisi
 Roberts dan Fomberg, serta tidak menyiratkan dukungan atau pengesahan dari
-penulis sumber maupun institusinya. Produksi materi ini dibantu oleh
+penulis sumber maupun institusinya. Produksi materi ini dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra**; seluruh kredit sumber dan kontributor
 manusia tetap dipertahankan.
 

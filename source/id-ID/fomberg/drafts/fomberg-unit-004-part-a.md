@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan perbaikan bukti dan pendamping penguasaan"
 date: "25 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Section 1.7"
 source_lines: "1923-2440"
 edition_unit_id: "O012-FOM-004"
@@ -27,12 +27,12 @@ Baris sumber berikutnya, 2441, adalah `\subsection{Mayer--Vietoris}`.
 
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-Terjemahan, pemformatan semantik, audit sumber, perbaikan bukti mandiri, dan
-materi penguasaan asli di bawah ini diterbitkan dengan lisensi yang sama.
+Terjemahan, pemformatan semantik, audit sumber, dan perbaikan bukti mandiri memakai lisensi yang sama;
+materi penguasaan asli di bawah ini: CC0 1.0.
 Perbaikan FOM-PR-05 dan FOM-PR-06 dibedakan secara eksplisit dari teks sumber.
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau afiliasi
 dengan penulis, pengajar, ataupun institusi mereka. Produksi terjemahan,
-struktur semantik, dan QA dibantu oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas
+struktur semantik, dan QA dikerjakan oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas
 arahan pengguna.
 
 # Eksisi {#o012-fom-u004-s07 data-source-lines="1923-2440"}

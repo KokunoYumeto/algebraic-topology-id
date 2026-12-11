@@ -3,7 +3,7 @@ title: "Laboratorium Komputasi 4 — Sintesis Lintas-Invarian"
 lang: id-ID
 course_id: "D60"
 laboratory_id: "D60-LAB04"
-license: "CC BY-SA 4.0"
+license: "CC0 1.0"
 edition_unit_id: "O012-ORIG-LAB04"
 course_route_unit_ids: ["D60-R04", "D60-R05", "D60-R12", "D60-R13", "D60-R14"]
 origin: "Materi asli edisi; bukan bagian dari sumber Roberts atau Fomberg."
@@ -372,7 +372,7 @@ masukan. Semua iterasi yang tampil di keluaran mempunyai urutan kanonis.
 ## Hak, atribusi, dan provenans {#o012-d60-lab04-rights}
 
 Laboratorium, program, uji, keluaran acuan, susunan perbandingan, petunjuk,
-interpretasi, dan solusi ini adalah materi asli edisi di bawah CC BY-SA 4.0.
+interpretasi, dan solusi ini adalah materi asli edisi di bawah dedikasi CC0 1.0.
 Jangkar konseptual yang dipakai ialah Roberts `Notes.tex:2826–3046` untuk
 baji dan kompleks presentasi, `Notes.tex:5370–5728` untuk korantai dan
 kohomologi, Fomberg `algebraic_topology.tex:610–613` untuk abelianisasi,
@@ -382,7 +382,7 @@ Pernyataan tentang invarian Hopf dan kedua tabel produk disusun mandiri untuk
 menutup kebutuhan sintesis; tidak ada ekspresi bank masalah Fomberg yang
 dikecualikan atau sumber tak berlisensi yang disalin.
 
-Produksi dilakukan dengan **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan
+Produksi dilaksanakan oleh **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan
 pengguna. Kredit, lisensi, dan hubungan sumber David Michael Roberts serta
 Yeheli Fomberg tetap dibedakan. Edisi independen ini tidak menyiratkan
 dukungan atau pengesahan penulis sumber maupun institusi mana pun.

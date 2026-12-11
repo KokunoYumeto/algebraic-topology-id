@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "25 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Sections 1.5-1.6"
 edition_unit_id: "O012-FOM-003"
 course_route_unit_id: "D60-R10"
@@ -24,15 +24,15 @@ setelah normalisasi LF dan satu LF penutup, dengan SHA-256
 
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-Terjemahan, pemformatan semantik, koreksi terbatas, perbaikan bukti, dan materi
-penguasaan asli di bawah ini diterbitkan dengan lisensi yang sama. Perubahan
+Terjemahan, pemformatan semantik, koreksi terbatas, dan perbaikan bukti memakai lisensi yang sama; materi
+penguasaan asli di bawah ini: CC0 1.0. Perubahan
 dicatat secara eksplisit dalam blok audit dan ledger. Tidak ada prosa dari
 bank soal Fomberg terpisah maupun materi MIT yang disalin ke dalam komponen
 ini.
 
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau afiliasi
 dengan Yeheli Fomberg, Nir Lazarovich, ataupun institusi mereka. Produksi
-terjemahan, struktur semantik, dan QA dibantu oleh
+terjemahan, struktur semantik, dan QA dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna.
 
 # Barisan eksak dan homologi relatif {#o012-fom-u003}

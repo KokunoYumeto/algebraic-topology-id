@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Uji deterministik untuk O012-D60-LAB02.
 
-SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-License-Identifier: CC0-1.0
 """
 from __future__ import annotations
 

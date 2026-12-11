@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "24 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l30-notice}
@@ -40,10 +40,10 @@ $v(x)\mathbin{\cdot}x=0$, bukan $1$. Semua koreksi dijelaskan dalam blok audit
 sumber dan audit pendamping.
 
 Enam pemeriksaan penguasaan, enam petunjuk, satu bukti korolari, dan enam
-solusi lengkap merupakan materi asli edisi dan tersedia di bawah CC BY 4.0.
+solusi lengkap merupakan materi asli edisi dan tersedia di bawah CC0 1.0.
 Edisi ini bersifat independen; edisi ini tidak disponsori, didukung,
 disahkan, ataupun diberi status resmi oleh David Michael Roberts atau
-institusinya. Produksi edisi ini dibantu oleh
+institusinya. Produksi edisi ini dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra**. Pernyataan ini menambah transparansi
 proses tanpa mengurangi kredit penulis sumber ataupun kredit kontributor
 manusia.

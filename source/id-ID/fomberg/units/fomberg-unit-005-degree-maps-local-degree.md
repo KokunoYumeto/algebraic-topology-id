@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan perbaikan bukti dan pendamping penguasaan"
 date: "25 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Section 1.11"
 source_lines: "2847-3122"
 edition_unit_id: "O012-FOM-005"
@@ -29,7 +29,7 @@ dengan SHA-256
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 Terjemahan, pemformatan semantik, koreksi terbatas, perbaikan bukti FOM-PR-12,
-dan materi penguasaan asli di bawah ini diterbitkan dengan lisensi yang sama.
+semua dengan lisensi yang sama; materi penguasaan asli di bawah ini: CC0 1.0.
 Semua perbaikan dibedakan dari teks sumber. Tidak ada prosa dari bank soal
 Fomberg terpisah maupun materi MIT yang disalin ke dalam komponen ini.
 
@@ -52,7 +52,7 @@ informasi matematis yang dibuang.
 
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau
 afiliasi dengan Yeheli Fomberg, Nir Lazarovich, ataupun institusi mereka.
-Produksi terjemahan, struktur semantik, dan QA dibantu oleh
+Produksi terjemahan, struktur semantik, dan QA dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna.
 
 # Derajat Pemetaan dan Derajat Lokal {#o012-fom-u005 data-source-lines="2847-3122" data-course-route-unit-id="D60-R12"}

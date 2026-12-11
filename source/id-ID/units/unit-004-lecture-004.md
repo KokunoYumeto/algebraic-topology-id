@@ -6,14 +6,14 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l04-notice}
 
 Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topology* karya David Michael Roberts (2019), tepatnya `Notes.tex` baris 878-1131 pada commit `b947ad2e9f9e301bfe24590a9db653bc54fa1a53`. Rentang itu dimulai dengan proposisi yang memuat penanda Kuliah 4 dan berakhir tepat setelah pernyataan tentang serat ruang penutup di sepanjang lintasan. Bukti pernyataan terakhir tidak terdapat dalam rentang unit ini. Karya sumber tersedia di bawah [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
-Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan diagram dan tugas dari catatan pinggir ke badan teks, serta koreksi atau klarifikasi terbatas yang dicatat satu per satu dalam ledger edisi. Di antaranya: arah pemetaan pada pelestarian koproduk; rumus $\sin(1/x)$ pada kurva sinus topolog; objek kanan bawah diagram naturalitas; kodomain transformasi $U\Rightarrow\pi_0$; karakterisasi SLPC yang benar beserta bukti global Proposisi 4.2; notasi prapeta $\chi^{-1}$; makna basis lingkungan dalam definisi SLPC; definisi pemetaan dan homotopi bertitik; kekontinuan fungsi yang turun melalui pemetaan kuadrat; serta penggunaan homeomorfisma pada definisi ruang penutup dan istilah baji untuk $S^1\vee S^1$. Materi pendamping penguasaan menjawab seluruh empat latihan dan satu pertanyaan sumber, serta melengkapi bukti Lema 4.1 yang tidak dituliskan dalam sumber. Materi baru ini juga tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan diagram dan tugas dari catatan pinggir ke badan teks, serta koreksi atau klarifikasi terbatas yang dicatat satu per satu dalam ledger edisi. Di antaranya: arah pemetaan pada pelestarian koproduk; rumus $\sin(1/x)$ pada kurva sinus topolog; objek kanan bawah diagram naturalitas; kodomain transformasi $U\Rightarrow\pi_0$; karakterisasi SLPC yang benar beserta bukti global Proposisi 4.2; notasi prapeta $\chi^{-1}$; makna basis lingkungan dalam definisi SLPC; definisi pemetaan dan homotopi bertitik; kekontinuan fungsi yang turun melalui pemetaan kuadrat; serta penggunaan homeomorfisma pada definisi ruang penutup dan istilah baji untuk $S^1\vee S^1$. Materi pendamping penguasaan menjawab seluruh empat latihan dan satu pertanyaan sumber, serta melengkapi bukti Lema 4.1 yang tidak dituliskan dalam sumber. Materi baru ini tersedia di bawah dedikasi CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 4 {#o012-rbt-l04}
 

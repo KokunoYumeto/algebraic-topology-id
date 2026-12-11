@@ -6,14 +6,14 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l03-notice}
 
 Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topology* karya David Michael Roberts (2019), tepatnya `Notes.tex` baris 585-877 pada commit `b947ad2e9f9e301bfe24590a9db653bc54fa1a53`. Baris 878 membuka proposisi yang penandanya, `\lecturenum{4}`, baru muncul pada baris 879; karena itu baris 878 disisihkan bersama isi proposisi untuk Unit 4 agar tidak ada lingkungan LaTeX yang terpotong. Karya sumber tersedia di bawah [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
-Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan empat tugas dari catatan pinggir atau prosa ke blok latihan, dan sepuluh koreksi atau klarifikasi terbatas: ketak-kosongan komponen terhubung; syarat jari-jari positif pada homotopi anulus; ketak-kosongan pada klaim $\pi_0(X)=*$; titik akhir homotopi gabungan; subinterval bagi paruh kedua homotopi gabungan; nama homotopi balik; ketak-kosongan dalam definisi keterhubungan lintasan; kategori asal objek pada definisi fungtor; kasus citra kosong pada bukti keterhubungan citra; dan asumsi keterhubungan lokal pada bukti kedua fungtorialitas $\pi_0$. Materi pendamping penguasaan menjawab seluruh lima latihan dan melengkapi bukti bahwa keterhubungan lintasan mengakibatkan keterhubungan. Materi baru ini juga tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, pemindahan empat tugas dari catatan pinggir atau prosa ke blok latihan, dan sepuluh koreksi atau klarifikasi terbatas: ketak-kosongan komponen terhubung; syarat jari-jari positif pada homotopi anulus; ketak-kosongan pada klaim $\pi_0(X)=*$; titik akhir homotopi gabungan; subinterval bagi paruh kedua homotopi gabungan; nama homotopi balik; ketak-kosongan dalam definisi keterhubungan lintasan; kategori asal objek pada definisi fungtor; kasus citra kosong pada bukti keterhubungan citra; dan asumsi keterhubungan lokal pada bukti kedua fungtorialitas $\pi_0$. Materi pendamping penguasaan menjawab seluruh lima latihan dan melengkapi bukti bahwa keterhubungan lintasan mengakibatkan keterhubungan. Materi baru ini tersedia di bawah dedikasi CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 3 {#o012-rbt-l03}
 

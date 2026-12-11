@@ -10,7 +10,7 @@ course_route_unit_ids:
   - D60-R04
   - D60-R05
   - D60-R06
-rights: "CC BY-SA 4.0"
+rights: "CC0 1.0"
 origin: "Materi edisi asli; bukan bagian dari sumber Roberts atau Fomberg."
 provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kredit dan hak komponen sumber tetap dipertahankan."
 ---
@@ -21,7 +21,7 @@ Berkas ini menambahkan petunjuk bagi 36 soal yang sudah mempunyai solusi
 lengkap dalam edisi. Soal dan solusi tersebut tidak disalin atau diubah di
 sini. Setiap blok menunjuk tepat ke satu soal, satu solusi yang sudah ada,
 komponen sumber, dan jalur berkas kanoniknya. Seluruh petunjuk merupakan materi
-edisi asli berlisensi CC BY-SA 4.0.
+edisi asli di bawah dedikasi CC0 1.0.
 
 ## D60-R01 — topologi dasar dan konstruksi universal {#o012-d60-hints-r01}
 

@@ -4,8 +4,8 @@
 Program ini memverifikasi empat model CW yang dibekukan untuk laboratorium;
 ia bukan pemecah umum masalah isomorfisma grup atau gelanggang.
 
-SPDX-License-Identifier: CC-BY-SA-4.0
-Materi asli edisi diproduksi dengan OpenAI Codex gpt-5.6-sol, Ultra.
+SPDX-License-Identifier: CC0-1.0
+Materi asli edisi diproduksi oleh OpenAI Codex gpt-5.6-sol, Ultra.
 """
 from __future__ import annotations
 

@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l16-notice}
@@ -58,7 +58,7 @@ dinormalkan menjadi $\widetilde X$, sedangkan penutup yang merealisasikan
 $H$ selalu ditulis terpisah sebagai $H\backslash\widetilde X$.
 
 Keenam pemeriksaan penguasaan beserta solusi lengkap merupakan materi asli
-edisi, tersedia di bawah CC BY 4.0. Materi itu tidak memperkenalkan
+edisi, tersedia di bawah CC0 1.0. Materi itu tidak memperkenalkan
 klasifikasi transformasi dek ataupun kepenuhan dan kesetiaan fungtor, yang
 merupakan perkara kuliah kemudian. Edisi ini bersifat independen; edisi ini
 tidak disponsori, didukung, disahkan, ataupun diberi status resmi oleh David

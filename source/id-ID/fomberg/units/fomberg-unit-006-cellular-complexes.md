@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan koreksi sumber dan pendamping penguasaan"
 date: "25 Agustus 2026"
 lang: id-ID
-rights: "Sumber dan adaptasi: CC BY-SA 4.0; lihat atribusi dan catatan perubahan di bawah."
+rights: "Sumber dan adaptasi: CC BY-SA 4.0; materi penguasaan asli: CC0 1.0; lihat atribusi dan catatan perubahan di bawah."
 source_component: "Fomberg Algebraic Topology, Section 1.12"
 source_lines: "3123-3517"
 edition_unit_id: "O012-FOM-006"
@@ -28,9 +28,9 @@ c16d595b8f8c4c67ea5f0f58c1ad7de83ac94efae509d3a8d3bef28da2522f19.
 
 Catatan sumber tersedia di bawah
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-Terjemahan, pemformatan semantik, koreksi terbatas, tujuh gambar ulang
-aksesibel, serta materi penguasaan asli di bawah ini diterbitkan dengan
-lisensi yang sama. Pembaca memakai tepat satu PNG untuk setiap gambar ulang;
+Terjemahan, pemformatan semantik, koreksi terbatas, dan tujuh gambar ulang
+aksesibel memakai lisensi yang sama; materi penguasaan asli di bawah ini:
+CC0 1.0. Pembaca memakai tepat satu PNG untuk setiap gambar ulang;
 master SVG berpasangan dipertahankan di sampingnya untuk rekam asal-usul,
 aksesibilitas, dan penggunaan ulang tanpa rugi. Semua perbaikan dibedakan
 dari teks sumber. Tidak ada prosa dari bank soal Fomberg terpisah maupun
@@ -49,7 +49,7 @@ bergantung pada warna atau tata letak.
 
 Edisi ini independen dan tidak menyiratkan dukungan, pengesahan, atau
 afiliasi dengan Yeheli Fomberg, Nir Lazarovich, ataupun institusi mereka.
-Produksi terjemahan, struktur semantik, gambar ulang, dan QA dibantu oleh
+Produksi terjemahan, struktur semantik, gambar ulang, dan QA dikerjakan oleh
 **OpenAI Codex gpt-5.6-sol, Ultra** atas arahan pengguna.
 
 # Kompleks Seluler {#o012-fom-u006 data-source-lines="3123-3517" data-course-route-unit-id="D60-R12"}

@@ -10,7 +10,7 @@ course_route_unit_ids:
   - D60-R10
   - D60-R11
   - D60-R12
-rights: "CC BY-SA 4.0"
+rights: "CC0 1.0"
 origin: "Materi edisi asli; bukan bagian dari sumber Roberts atau Fomberg."
 provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kredit dan hak komponen sumber tetap dipertahankan."
 ---
@@ -25,7 +25,7 @@ Untuk pemakaian sebagai ujian, kerjakan delapan soal terlebih dahulu tanpa
 membuka kedua bagian tersebut.
 
 Seluruh soal dan solusi pada berkas ini merupakan materi edisi asli
-berlisensi CC BY-SA 4.0. Materi ini tidak berasal dari bank soal Fomberg yang
+di bawah dedikasi CC0 1.0. Materi ini tidak berasal dari bank soal Fomberg yang
 dikecualikan, tidak menyiratkan kepengarangan atau pengesahan dari penulis
 sumber, dan tidak mengubah urutan maupun penomoran edisi Roberts dan Fomberg.
 

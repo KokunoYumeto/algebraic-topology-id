@@ -12,7 +12,7 @@ course_route_unit_ids:
   - D60-R05
   - D60-R06
   - D60-R07
-rights: "CC BY-SA 4.0"
+rights: "CC0 1.0"
 origin: "Materi edisi asli; bukan bagian dari sumber Roberts atau Fomberg."
 provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kredit dan hak komponen sumber tetap dipertahankan."
 ---
@@ -22,8 +22,8 @@ provenance: "OpenAI Codex gpt-5.6-sol, Ultra; disusun atas arahan pengguna; kred
 Asesmen ini menguji hubungan lintas-topik dari `D60-R01` sampai `D60-R07`.
 Setiap soal diikuti petunjuk dan solusi lengkap. Untuk pemakaian sebagai ujian,
 kerjakan delapan soal terlebih dahulu tanpa membuka kedua bagian tersebut.
-Seluruh soal dan solusi pada berkas ini merupakan materi edisi asli berlisensi
-CC BY-SA 4.0; materi ini tidak mengubah urutan atau penomoran edisi Roberts dan
+Seluruh soal dan solusi pada berkas ini merupakan materi edisi asli di bawah
+dedikasi CC0 1.0; materi ini tidak mengubah urutan atau penomoran edisi Roberts dan
 Fomberg.
 
 ## Soal 1 — hasil bagi interval dan lingkaran {#o012-d60-ca01-s01}

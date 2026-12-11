@@ -6,7 +6,7 @@ author:
   - "Edisi Bahasa Indonesia dengan pendamping penguasaan"
 date: "22 Agustus 2026"
 lang: id-ID
-rights: "Materi adaptasi dan materi pendamping: CC BY 4.0; lihat atribusi di bawah."
+rights: "Materi adaptasi: CC BY 4.0; materi pendamping: CC0 1.0; lihat atribusi di bawah."
 ---
 
 # Tentang unit ini {.unnumbered #o012-rbt-l08-notice}
@@ -15,7 +15,7 @@ Unit ini merupakan terjemahan dan adaptasi bahasa Indonesia atas *Algebraic Topo
 
 Perubahan pada unit ini meliputi penerjemahan, pemformatan ulang agar mudah dibaca, pemberian pengenal stabil, serta pemindahan semua keterangan dan diagram pinggir ke urutan bacaan utama. Beberapa cacat sumber diperbaiki secara independen: pada lema konjugasi, arah morfisma $a$ diubah dari $\Gamma(y,x)$ menjadi $\Gamma(x,y)$ agar semua komposit bertipe benar menurut urutan komposisi aljabar yang dinyatakan sumber; salah eja “groupids” diperbaiki; dua kemunculan $\Pi$ yang kehilangan subskrip $1$ pada rumus produk dan koproduk dipulihkan menjadi $\Pi_1$; frasa “such an cover” diperbaiki; dan dalam contoh kontraksi, $h(0,x)=x_0$ diperbaiki menjadi $h(1,x)=x_0$, sesuai $H|_{\{1\}\times X}$ yang konstan. Ada pula ketidakselarasan cakupan: definisi sumber memakai $\pi_0$ hanya untuk ruang SLSC, sedangkan proposisi berikutnya mengklaim fungtor pada semua pasangan ruang. Edisi ini mempertahankan rumus $\pi_0$ pada kasus SLSC dan memakai kelas homotopi berujung tetap $[\{*\},P_x^yX]$ untuk perluasan ke semua pasangan, konsisten dengan definisi umum $\pi_1$ pada Kuliah 7. Diagram komutatif ditulis ulang sebagai susunan rumus dengan uraian tekstual agar hubungan panahnya tetap dapat diakses.
 
-Rentang sumber memuat satu latihan, tentang daerah berbentuk bintang, tetapi tidak memberikan solusinya. Lema struktur grupoid dan proposisi fungtorialitas grupoid fundamental juga diberikan tanpa bukti. Bagian pendamping penguasaan mempertahankan latihan sumber tersebut dan menambahkan empat pemeriksaan edisi, semuanya dengan solusi lengkap: lema konjugasi dan aksi bebas-transitif; keabsahan komposisi, fungtorialitas $\Pi_1$, serta fungtor monodromi dan aksi kanan; kriteria keterhubungan sederhana dan penutup; serta argumen kontraksi melalui grupoid. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC BY 4.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
+Rentang sumber memuat satu latihan, tentang daerah berbentuk bintang, tetapi tidak memberikan solusinya. Lema struktur grupoid dan proposisi fungtorialitas grupoid fundamental juga diberikan tanpa bukti. Bagian pendamping penguasaan mempertahankan latihan sumber tersebut dan menambahkan empat pemeriksaan edisi, semuanya dengan solusi lengkap: lema konjugasi dan aksi bebas-transitif; keabsahan komposisi, fungtorialitas $\Pi_1$, serta fungtor monodromi dan aksi kanan; kriteria keterhubungan sederhana dan penutup; serta argumen kontraksi melalui grupoid. Seluruh materi pendamping yang ditambahkan tersedia di bawah CC0 1.0. Edisi ini bersifat independen dan tidak menyiratkan dukungan atau pengesahan dari penulis sumber.
 
 # Kuliah 8 {#o012-rbt-l08}
 
@@ -562,7 +562,7 @@ $\Pi_1(X)\cong\operatorname{Codisc}(X)$, sehingga $X$ terhubung sederhana.
 
 Latihan Sumber 8.1 di atas berasal dari Roberts. Pemeriksaan 8.2--8.5 dan
 seluruh solusi berikut merupakan materi asli edisi ini, ditambahkan di bawah
-CC BY 4.0 untuk menutup langkah yang tidak dibuktikan dalam rentang sumber.
+CC0 1.0 untuk menutup langkah yang tidak dibuktikan dalam rentang sumber.
 
 ## Solusi Latihan Sumber 8.1 {#o012-rbt-l08-sol-001}
 
