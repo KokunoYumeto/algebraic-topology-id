@@ -35,7 +35,7 @@ D60. Masih mungkin ada kesalahan.
 - [`source/id-ID/`](source/id-ID/): sumber semantik; [`output/`](output/): pembaca HTML dan PDF;
   [`00_control/`](00_control/): status produksi dan identitas otoritas.
 - [`backend/`](backend/): graf `curriculum.interop 0.1.0` yang netral-lokal (8.338 rekaman, 10.041.269 byte; digest
-  bundel `c7053c398e6babdc37a9f9ecd952beeb9c9f5af37f823613c599449688df681a`) untuk otoritas, unit, segmen, konsep,
+  bundel `099ca087ffc860c5823c5f1496a5172da85e7d5077f092108420a4fa934ff07e`) untuk otoritas, unit, segmen, konsep,
   istilah, relasi, latihan–solusi, hak, koreksi, QA, dan artefak.
 - Pembaca untuk cakupan sebelumnya tetap tersedia tanpa perubahan, misalnya
   [Unit 1–25](https://kokunoyumeto.github.io/algebraic-topology-id/units-001-025/) dan [Roberts 30/30 + Fomberg 1.1–1.12](https://kokunoyumeto.github.io/algebraic-topology-id/roberts-001-030-fomberg-001-006/); lisensi isinya mengikuti [matriks cakupan lisensi](LICENSE.md).
